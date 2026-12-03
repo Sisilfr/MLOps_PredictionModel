@@ -17,3 +17,15 @@ execute_notebook.py
 
 # Jupyter Checkpoints
 .ipynb_checkpoints/
+
+# Secrets / local env
+.env
+
+# Private docs containing server IP & API key
+DOCS.md
+/Fraud_Detection_Case_A.postman_collection.json
+
+# Large archives & report files
+*.zip
+*.pdf
+
